@@ -99,6 +99,6 @@ This repository applies two distinct licenses to different classes of original m
 ## 6. Code Availability Statements (Manuscript Options)
 
 - **Option A (If published to GitHub & Zenodo before submission):**
-  *All inference code, synthetic validation suites, unit tests, and derived machine-readable tables are publicly available on GitHub (`<GITHUB_URL>`) and permanently archived on Zenodo (`<ZENODO_DOI>`).* *(Insert actual URL and DOI only after creating the release.)*
+  *All inference code, synthetic validation suites, unit tests, and derived machine-readable tables are publicly available on GitHub (`https://github.com/krishnabehera-cs/ssrap-multimodal-gp`), and the permanent Zenodo DOI will be added after the first release.*
 - **Option B (If released upon acceptance — matches current manuscript):**
   *Reproducibility scripts, unit tests, and machine-readable tables are prepared in the accompanying reproducibility package for public release upon acceptance.*

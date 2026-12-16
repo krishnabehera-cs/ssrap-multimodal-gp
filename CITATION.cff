@@ -8,7 +8,7 @@ authors:
   - family-names: "Behera"
     given-names: "Krishna Kumar"
     affiliation: "Independent Researcher, India"
-repository-code: "https://github.com/krishnakumarbehera/ssrap-multimodal-gp" # Update if username differs before release
+repository-code: "https://github.com/krishnabehera-cs/ssrap-multimodal-gp"
 abstract: >-
   Vectorized FP64 GPU-accelerated shared-frequency multi-modal Gaussian Process
   inference framework for super-slowly rotating magnetic Ap (ssrAp) stars across
@@ -20,12 +20,3 @@ keywords:
   - stellar-rotation
   - magnetic-stars
   - pytorch
-preferred-citation:
-  type: article
-  authors:
-    - family-names: "Behera"
-      given-names: "Krishna Kumar"
-      affiliation: "Independent Researcher, India"
-  title: "Shared-Frequency Multi-Modal Gaussian Process Inference for Super-Slowly Rotating Magnetic Ap Stars: Double-Wave Aliasing, Chromatic Anti-Phase Variability, and Outlier Diagnostics"
-  journal: "Astronomy & Computing"
-  year: 2026
