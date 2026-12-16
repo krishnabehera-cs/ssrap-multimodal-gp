@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software or derived results, please cite it as below."
+type: software
+title: "ssrap-multimodal-gp: Shared-Frequency Multi-Modal Gaussian Process Inference for Super-Slowly Rotating Magnetic Ap Stars"
+version: 1.0.0
+date-released: "2026-12-16"
+authors:
+  - family-names: "Behera"
+    given-names: "Krishna Kumar"
+    affiliation: "Independent Researcher, India"
+repository-code: "https://github.com/krishnakumarbehera/ssrap-multimodal-gp" # Update if username differs before release
+abstract: >-
+  Vectorized FP64 GPU-accelerated shared-frequency multi-modal Gaussian Process
+  inference framework for super-slowly rotating magnetic Ap (ssrAp) stars across
+  heterogeneous photometric and magnetometric surveys.
+keywords:
+  - gaussian-processes
+  - time-series-analysis
+  - chemically-peculiar-stars
+  - stellar-rotation
+  - magnetic-stars
+  - pytorch
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Behera"
+      given-names: "Krishna Kumar"
+      affiliation: "Independent Researcher, India"
+  title: "Shared-Frequency Multi-Modal Gaussian Process Inference for Super-Slowly Rotating Magnetic Ap Stars: Double-Wave Aliasing, Chromatic Anti-Phase Variability, and Outlier Diagnostics"
+  journal: "Astronomy & Computing"
+  year: 2026

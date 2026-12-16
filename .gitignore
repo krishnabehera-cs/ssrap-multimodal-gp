@@ -1,0 +1,24 @@
+# Python / virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.pytest_cache/
+
+# Raw archival downloads (retrieved via src/fetch_*.py; not redistributed)
+data/
+data_tier_a/
+data_tier_b_h24/
+data_tier_c_rm09/
+*.parquet
+
+# Temporary / OS / IDE files
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+.ipynb_checkpoints/
+.vscode/
+.idea/
